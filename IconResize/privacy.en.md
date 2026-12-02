@@ -1,26 +1,31 @@
 # Privacy Policy
 
-Icon Resize is an image editing application that allows users to resize images, apply custom shapes, and save them as PNG files.
+This page explains how "IconResize" (the "App") handles user information.
 
-[Information Collected]
-This app does not collect user personal information (such as name or email address).
+Last updated: December 2, 2026
 
-[Photos and Images]
-Images selected by the user are used solely for loading, editing, and saving within the application.
-All image processing is performed locally on the user's device. Image data is never transmitted to the developer's servers.
+## Information Collected
 
-[Internet Connectivity]
-The core functionality of this application does not require an internet connection.
+The App does not collect personal information such as your name or email address.
 
-[About Advertising]
-This application does not display advertisements.
-If advertisements are added in the future, this Privacy Policy will be updated accordingly.
+Images you open in the App are used only on your device to resize them and process their backgrounds. Your images are never sent to the developer's servers.
 
-[Provision to Third Parties]
-Collected information will not be provided to third parties.
+## Photo Library
 
-[Contact Us]
-For inquiries, please contact us via the support URL listed on the App Store.
+The App uses your photo library only when you choose an image from "Photos". Only the images you select are loaded.
 
-[Changes]
-This policy is subject to change without notice.
+## Saving
+
+Images you create are saved only to the location you choose after tapping "Save". Your settings (Mode, Background, and so on) are stored only on your device.
+
+## Sharing with Third Parties
+
+The App does not share user information with third parties. The App does not use any advertising or analytics services.
+
+## Contact Us
+
+Email: contact.kawa.app@gmail.com
+
+## Changes to This Policy
+
+If this policy changes, we will post the update on this page.
