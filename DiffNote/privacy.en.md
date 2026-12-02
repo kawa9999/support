@@ -1,27 +1,39 @@
 # Privacy Policy
 
-This app A note app that puts two texts side by side and shows you what changed, at a glance.
+This page explains how "DiffNote" (the "App") handles user information.
 
-[Where Your Notes Are Stored]
-* On your device: Your notes, folders, and pin and lock states are stored on your device.
-* iCloud (optional): Only if you turn on iCloud in Settings, your notes are stored in your own private area of Apple's iCloud (CloudKit) and sync across your iPhone, iPad, and Mac signed in to the same Apple Account. iCloud is off by default. Apple manages this data, and the developer has no access to it. iCloud is covered by Apple's Privacy Policy.
+Last updated: December 2, 2026
 
-[Deleting Your Data]
-* You can delete notes in the App. Notes permanently deleted from the trash cannot be recovered.
-* Deleting the App removes the data stored on your device.
-* You can manage or delete iCloud data under iCloud in your device's Settings app.
+## Information Collected
 
-[Information Collected]
-This app does not collect user personal information (such as name or email address).
+The App does not collect personal information such as your name or email address.
 
-[About Advertising]
-This application does not display advertisements.
+Your notes are stored on your device. Your notes are never sent to the developer's servers.
 
-[Provision to Third Parties]
-Collected information will not be provided to third parties.
+## iCloud
 
-[Contact Us]
-For inquiries, please contact us via the support URL listed on the App Store.
+Only when you turn on iCloud in Settings, notes in your iCloud folders are stored in your own iCloud account and synced with your other devices signed in to the same Apple Account. They are stored in Apple's iCloud, and the developer cannot see the contents of your notes.
 
-[Changes]
-This policy is subject to change without notice.
+iCloud is off by default. When it is off, your notes are stored only on your device.
+
+## Files
+
+The App reads a text file only when you choose it with "Import File" or drag and drop it onto the screen. What it reads is saved as a note.
+
+"Save File" saves only to the location you choose. "Share" sends the contents of a note only to the destination you choose.
+
+## Settings
+
+Your settings, such as Font Size, Font Design, and comparison options, are stored only on your device.
+
+## Sharing with Third Parties
+
+The App does not share user information with third parties. The App does not use any advertising or analytics services.
+
+## Contact Us
+
+Email: contact.kawa.app@gmail.com
+
+## Changes to This Policy
+
+If this policy changes, we will post the update on this page.
